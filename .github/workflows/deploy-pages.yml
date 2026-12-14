@@ -1,3 +1,4 @@
+# Re-run deployment as a fresh workflow attempt so the Pages artifact is available.
 name: Deploy Apex FC to GitHub Pages
 
 on:
